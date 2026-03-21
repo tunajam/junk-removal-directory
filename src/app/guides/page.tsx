@@ -22,6 +22,31 @@ const GUIDES = [
     excerpt: 'Side-by-side comparison with pros/cons, cost breakdown by project type, and a decision flowchart.',
   },
   {
+    slug: 'junk-removal-cost-guide',
+    title: 'How Much Does Junk Removal Cost in 2026?',
+    excerpt: 'Pricing by item type, full truck vs partial loads, hidden fees, and tips to save money on your next cleanout.',
+  },
+  {
+    slug: 'what-can-junk-removal-take',
+    title: 'What Can (and Can\'t) Junk Removal Companies Take?',
+    excerpt: 'Complete list of accepted and refused items — furniture, appliances, electronics, hazardous materials, and more.',
+  },
+  {
+    slug: 'junk-removal-for-estate-cleanouts',
+    title: 'Junk Removal for Estate Cleanouts: Complete Guide',
+    excerpt: 'Timeline, costs, emotional tips, what to keep, and how to hire the right company for estate cleanouts.',
+  },
+  {
+    slug: 'diy-vs-professional-junk-removal',
+    title: 'DIY vs Professional Junk Removal: Which Saves More?',
+    excerpt: 'Side-by-side cost comparison — truck rental, dump fees, time investment, and when each option wins.',
+  },
+  {
+    slug: 'garage-cleanout-guide',
+    title: 'Garage Cleanout Guide: From Cluttered to Clean',
+    excerpt: 'Step-by-step plan to clean out your garage — what to toss, organize, donate, and when to call the pros.',
+  },
+  {
     slug: 'getting-started',
     title: `Getting Started with ${config.industry.singular}`,
     excerpt: 'Everything you need to know before hiring a provider.',
